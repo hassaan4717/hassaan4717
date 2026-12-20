@@ -1,10 +1,10 @@
 # Muhammad Hassaan Masood
 
-**Computer Science Graduate | Machine Learning & Computer Vision | Video Understanding & Multimodal AI**
+**Computer Science Graduate | Computer Vision & Deep Learning | Multimodal AI**
 
-Computer Science graduate from Air University, Islamabad, with research interests centered on **Machine Learning, Computer Vision, Video Understanding, Temporal Modeling, and Multimodal Learning**.
+Computer Science graduate from Air University, Islamabad, with research interests in **Computer Vision, Deep Learning, Visual Representation Learning, Multi-Scale Feature Learning**, particularly the detection of faint sources.
 
-My work focuses on understanding visual information from images and videos, learning robust representations, modeling temporal and cross-modal information, and developing intelligent systems for real-world visual data.
+My work focuses on developing robust visual representations and exploring deep learning methods for challenging image-based detection and recognition tasks. My broader interests also include **Video Understanding, Temporal Modeling, Domain Generalisation, and Multimodal Learning**.
 
 Alongside my primary computer vision research, I explore **representation learning, generative AI, scientific machine learning, and multimodal scientific data analysis**. I also work with **LLMs, RAG, GraphRAG, and agentic systems** as complementary tools for building knowledge-intensive AI systems.
 
